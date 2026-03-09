@@ -1,0 +1,24 @@
+{
+  "name": "agent-works",
+  "version": "1.0.0",
+  "description": "Local Edge/Playwright MCP automation for live web developer workflows.",
+  "main": "playwright-edge-mcp.js",
+  "scripts": {
+    "mcp:edge": "node scripts/set-mcp-owner.js vscode && node playwright-edge-mcp.js",
+    "mcp:owner:vscode": "node scripts/set-mcp-owner.js vscode",
+    "install:edge": "npx playwright install msedge",
+    "check": "node --check playwright-edge-mcp.js && node --check scripts/set-mcp-owner.js && node --check scripts/mcp-init-page.js",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "playwright",
+    "edge",
+    "mcp",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
