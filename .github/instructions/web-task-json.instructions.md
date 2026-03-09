@@ -23,10 +23,6 @@ Keep website task JSON files strict, reusable, and easy for agents to execute.
 - Use role/aria-style selectors where possible.
 - Avoid brittle text-only selectors unless no alternative exists.
 
-## WhatsApp-specific safety
-- Default `site_profile` to `whatsapp-web` only for WhatsApp tasks.
-- Always draft message first.
-- Require confirmation before send.
 
 ## Validation checklist
 1. Schema-valid JSON.
