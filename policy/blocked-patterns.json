@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "criticalTerms": [
+    "registration fee",
+    "processing fee",
+    "training fee",
+    "pay to apply",
+    "send otp",
+    "bank details",
+    "card details",
+    "install anydesk",
+    "install teamviewer"
+  ],
+  "blockedHostPatterns": [
+    "bit.ly",
+    "tinyurl.com",
+    "t.co",
+    "forms.gle",
+    "drive.google.com"
+  ],
+  "blockedContactChannels": [
+    "telegram",
+    "signal",
+    "discord"
+  ],
+  "reviewContactChannels": [
+    "whatsapp"
+  ],
+  "blockedAttachmentExtensions": [
+    ".exe",
+    ".msi",
+    ".bat",
+    ".cmd",
+    ".scr",
+    ".zip",
+    ".rar"
+  ]
+}

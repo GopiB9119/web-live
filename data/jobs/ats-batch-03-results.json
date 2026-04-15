@@ -1,0 +1,587 @@
+{
+  "totalUrls": 50,
+  "succeeded": 20,
+  "failed": 30,
+  "results": [
+    {
+      "url": "https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4",
+      "jobPostingId": 72,
+      "title": "Software Engineer, Identity Platform",
+      "companyName": "OpenAI",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-72\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-72\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-72\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-72\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9",
+      "jobPostingId": 73,
+      "title": "Software Engineer, Infrastructure - Analytics Platform",
+      "companyName": "OpenAI",
+      "locationText": "TELECOMMUTE | San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-73\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-73\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-73\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-73\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73",
+      "jobPostingId": 74,
+      "title": "Software Engineer, Monetization Product & Platform",
+      "companyName": "OpenAI",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-74\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-74\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-74\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-74\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/openai/4349f80b-3518-4e4d-b9eb-3e5e9b490cc7",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/openai/4349f80b-3518-4e4d-b9eb-3e5e9b490cc7",
+      "jobPostingId": 75,
+      "title": "Software Engineer, Platform Systems",
+      "companyName": "OpenAI",
+      "locationText": "London, Greater London, United Kingdom",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-75\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-75\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-75\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-75\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/openai/5e4ed6d1-2417-4bf5-bae0-905931c488e3",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/openai/5e4ed6d1-2417-4bf5-bae0-905931c488e3",
+      "jobPostingId": 76,
+      "title": "Software Engineer, Platform Systems",
+      "companyName": "OpenAI",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-76\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-76\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-76\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-76\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/postman/jobs/6250410003",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/postman/jobs/6250410003",
+      "jobPostingId": 77,
+      "title": "Backend and System Engineer (nodeJS or Golang)",
+      "companyName": "Postman",
+      "locationText": "New York, New York, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-77\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-77\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-77\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-77\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/postman/jobs/7485114003",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/postman/jobs/7485114003",
+      "jobPostingId": 78,
+      "title": "Backend and System Engineer, Flows",
+      "companyName": "Postman",
+      "locationText": "New York, New York, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-78\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-78\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-78\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-78\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/ramp/7bfa613e-151c-469b-9973-c89ee3d14838",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/ramp/7bfa613e-151c-469b-9973-c89ee3d14838",
+      "jobPostingId": 79,
+      "title": "Backend Engineer, Ops",
+      "companyName": "Ramp",
+      "locationText": "TELECOMMUTE | New York City, NY, USA",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-79\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-79\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-79\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-79\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/ramp/42527ca9-03b9-499e-a5c4-18e4245af138",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/ramp/42527ca9-03b9-499e-a5c4-18e4245af138",
+      "jobPostingId": 80,
+      "title": "Software Engineer, Dev API",
+      "companyName": "Ramp",
+      "locationText": "TELECOMMUTE | New York City, NY, USA",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-80\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-80\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-80\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-80\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/ramp/f5b60cf1-c0ec-42c1-89db-ece853e998ab",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/ramp/f5b60cf1-c0ec-42c1-89db-ece853e998ab",
+      "jobPostingId": 81,
+      "title": "Software Engineer, Growth Platform",
+      "companyName": "Ramp",
+      "locationText": "TELECOMMUTE | New York City, NY, USA",
+      "status": "blocked",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-81\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-81\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-81\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-81\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
+      "jobPostingId": 82,
+      "title": "Software Engineer, Backend",
+      "companyName": "Robinhood",
+      "locationText": "Menlo Park, CA",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-82\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-82\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-82\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-82\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4676600005",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4676600005",
+      "jobPostingId": 83,
+      "title": "Full-Stack Software Engineer, (Forward Deployed), GPS",
+      "companyName": "Scale AI",
+      "locationText": "Doha, Qatar",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-83\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-83\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-83\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-83\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4676602005",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4676602005",
+      "jobPostingId": 84,
+      "title": "Full-Stack Software Engineer, (Forward Deployed), GPS",
+      "companyName": "Scale AI",
+      "locationText": "Dubai, UAE",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-84\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-84\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-84\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-84\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4594879005",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4594879005",
+      "jobPostingId": 85,
+      "title": "Software Engineer, Platform",
+      "companyName": "Scale AI",
+      "locationText": "San Francisco, CA; New York, NY",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-85\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-85\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-85\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-85\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://www.squarespace.com/about/careers?gh_jid=7557125",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.squarespace.com/about/careers?gh_jid=6916702",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.squarespace.com/about/careers?gh_jid=6995465",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/udemy/job/5781303004?gh_jid=5781303004",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/zip/d47287f7-97cc-4216-8c34-737a59a1f9c0",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/zip/d47287f7-97cc-4216-8c34-737a59a1f9c0",
+      "jobPostingId": 86,
+      "title": "Software Engineer, Backend (All Levels)",
+      "companyName": "Zip",
+      "locationText": "TELECOMMUTE | San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-86\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-86\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-86\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-86\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/zip/9793cdba-8ef8-4db9-b059-7b9449db18ce",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/zip/9793cdba-8ef8-4db9-b059-7b9449db18ce",
+      "jobPostingId": 87,
+      "title": "Software Engineer, Backend (All Levels)",
+      "companyName": "Zip",
+      "locationText": "TELECOMMUTE | Toronto, Ontario, Canada",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-87\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-87\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-87\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-87\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/6440856?gh_jid=6440856",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/7766762?gh_jid=7766762",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.brex.com/careers/7467124002?gh_jid=7467124002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/7296759",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/checkr/jobs/7296759",
+      "jobPostingId": 88,
+      "title": "Software Engineer II",
+      "companyName": "Checkr",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-88\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-88\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-88\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-88\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7599359003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7695144003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7646578003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7568455003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7528839003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7660127003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7568453003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7677358003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7453479003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7651321003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7646546003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7453478003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7694827003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7609528003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7609149003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7613695",
+      "ok": false,
+      "attempts": 2,
+      "error": "Job URL resolved to an unsupported final host: https://www.mongodb.com/careers/jobs/7613695"
+    },
+    {
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7381061",
+      "ok": false,
+      "attempts": 2,
+      "error": "Job URL resolved to an unsupported final host: https://www.mongodb.com/careers/jobs/7381061"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/6691637",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/tripadvisor/jobs/6691637",
+      "jobPostingId": 89,
+      "title": "Software Engineer I",
+      "companyName": "Tripadvisor",
+      "locationText": "Kraków, Poland",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-89\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-89\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-89\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-89\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/6977663",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/tripadvisor/jobs/6977663",
+      "jobPostingId": 90,
+      "title": "Software Engineer II",
+      "companyName": "Tripadvisor",
+      "locationText": "Oxford or London, UK",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-90\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-90\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-90\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-90\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/6119964",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/tripadvisor/jobs/6119964",
+      "jobPostingId": 91,
+      "title": "Software Engineer II",
+      "companyName": "Tripadvisor",
+      "locationText": "Poland",
+      "status": "review_required",
+      "duplicate": true,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-91\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-91\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-91\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-91\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://careers.airbnb.com/positions/7365942?gh_jid=7365942",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://careers.airbnb.com/positions/7767867?gh_jid=7767867",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/6619439?gh_jid=6619439",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/5844714?gh_jid=5844714",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/7299272?gh_jid=7299272",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/7595104?gh_jid=7595104",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    }
+  ]
+}

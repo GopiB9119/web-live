@@ -1,0 +1,11 @@
+Dear Hiring Team,
+
+I am applying for the Software Engineer, Developer Enablement role at Benchling. I am a software engineer based in Hyderabad, Telangana, India with 2+ years of hands-on experience, with experience building backend and platform systems.
+
+At TheAdsutra, I have been designing and developing full-stack applications with Java Spring Boot (backend) and React + TypeScript (frontend). At NearBuzz, I gained proficiency in mobile application development using Android & Flutter. My core stack includes REST APIs.
+
+The Software Engineer, Developer Enablement opportunity at Benchling is a strong match for my background in shipping practical product work, building reliable APIs, and collaborating closely with engineering teams to deliver maintainable software.
+
+Thank you for your consideration.
+
+Vamsi Banoth

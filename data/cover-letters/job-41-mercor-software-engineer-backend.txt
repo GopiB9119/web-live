@@ -1,0 +1,11 @@
+Dear Hiring Team,
+
+I am applying for the Software Engineer, Backend role at Mercor. I am a software engineer based in Hyderabad, Telangana, India with 2+ years of hands-on experience, with experience building backend and platform systems.
+
+At TheAdsutra, I have been designing and developing full-stack applications with Java Spring Boot (backend) and React + TypeScript (frontend). At Aignit, I developed and maintained full-stack applications using Python (backend) and Angular (frontend). My core stack includes Python and REST APIs.
+
+The Software Engineer, Backend opportunity at Mercor is a strong match for my background in shipping practical product work, building reliable APIs, and collaborating closely with engineering teams to deliver maintainable software.
+
+Thank you for your consideration.
+
+Vamsi Banoth

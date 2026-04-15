@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "defaultDecision": "review",
+  "companyCareerSites": {
+    "mode": "manual_allowlist",
+    "notes": [
+      "Official employer career domains should be allowlisted deliberately as they are confirmed.",
+      "A company brand name alone is not enough. The final host must still resolve to a trusted employer or approved ATS path."
+    ],
+    "hosts": []
+  },
+  "approvedAtsProviders": [
+    {
+      "name": "Greenhouse",
+      "hostPatterns": [
+        "boards.greenhouse.io",
+        "*.greenhouse.io"
+      ],
+      "requiresEmployerVerification": true
+    },
+    {
+      "name": "Lever",
+      "hostPatterns": [
+        "jobs.lever.co",
+        "*.lever.co"
+      ],
+      "requiresEmployerVerification": true
+    },
+    {
+      "name": "Ashby",
+      "hostPatterns": [
+        "jobs.ashbyhq.com",
+        "*.ashbyhq.com"
+      ],
+      "requiresEmployerVerification": true
+    },
+    {
+      "name": "Workday",
+      "hostPatterns": [
+        "*.myworkdayjobs.com"
+      ],
+      "requiresEmployerVerification": true
+    },
+    {
+      "name": "SmartRecruiters",
+      "hostPatterns": [
+        "jobs.smartrecruiters.com",
+        "*.smartrecruiters.com"
+      ],
+      "requiresEmployerVerification": true
+    }
+  ],
+  "reviewOnlyBoards": [
+    {
+      "name": "LinkedIn Jobs",
+      "hostPatterns": [
+        "*.linkedin.com"
+      ],
+      "requiresFinalApplyVerification": true
+    },
+    {
+      "name": "Indeed",
+      "hostPatterns": [
+        "*.indeed.com",
+        "*.indeed.co.in"
+      ],
+      "requiresFinalApplyVerification": true
+    },
+    {
+      "name": "Naukri",
+      "hostPatterns": [
+        "*.naukri.com"
+      ],
+      "requiresFinalApplyVerification": true
+    }
+  ],
+  "blockedAtIntake": {
+    "hostPatterns": [
+      "bit.ly",
+      "tinyurl.com",
+      "t.co",
+      "forms.gle"
+    ],
+    "notes": [
+      "Shorteners and anonymous forms should not be trusted as application endpoints.",
+      "Review-only boards are discovery surfaces, not trust overrides."
+    ]
+  }
+}

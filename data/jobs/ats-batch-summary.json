@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-04-14T14:39:33.513Z",
+  "totals": {
+    "totalUrls": 200,
+    "succeeded": 104,
+    "failed": 96
+  },
+  "chunks": [
+    {
+      "file": "ats-batch-01-results.json",
+      "totalUrls": 50,
+      "succeeded": 22,
+      "failed": 28
+    },
+    {
+      "file": "ats-batch-02-results.json",
+      "totalUrls": 50,
+      "succeeded": 42,
+      "failed": 8
+    },
+    {
+      "file": "ats-batch-03-results.json",
+      "totalUrls": 50,
+      "succeeded": 20,
+      "failed": 30
+    },
+    {
+      "file": "ats-batch-04-results.json",
+      "totalUrls": 50,
+      "succeeded": 20,
+      "failed": 30
+    }
+  ],
+  "failureReasons": [
+    {
+      "reason": "Parse failed",
+      "count": 71
+    },
+    {
+      "reason": "HTTP 403",
+      "count": 15
+    },
+    {
+      "reason": "Other",
+      "count": 9
+    },
+    {
+      "reason": "Timed out",
+      "count": 1
+    }
+  ]
+}

@@ -7,7 +7,19 @@
     "mcp:edge": "node scripts/set-mcp-owner.js vscode && node playwright-edge-mcp.js",
     "mcp:owner:vscode": "node scripts/set-mcp-owner.js vscode",
     "install:edge": "npx playwright install msedge",
-    "check": "node --check playwright-edge-mcp.js && node --check scripts/set-mcp-owner.js && node --check scripts/mcp-init-page.js",
+    "profile:extract": "node src/profile/extract-resume.js --input Vamsi_banoth_resume.pdf --output data/profile/vamsi-banoth.profile.json",
+    "profile:store": "node src/storage/seed-profile.js --input data/profile/vamsi-banoth.profile.json",
+    "profile:sync": "npm run profile:extract && npm run profile:store",
+    "db:init": "node src/storage/init-db.js",
+    "job:intake": "node src/jobs/intake-job.js",
+    "job:fetch": "node src/jobs/fetch-and-intake-job.js",
+    "plan:application": "node src/planner/build-application-plan-cli.js",
+    "plan:official": "node scripts/prepare-official-ats-job.js",
+    "plan:answer": "node src/planner/apply-manual-answer-cli.js",
+    "execute:plan": "node src/executor/execute-plan-cli.js",
+    "trust:evaluate": "node src/trust/evaluate-job-cli.js",
+    "review:jobs": "node src/review/review-jobs-cli.js",
+    "check": "node scripts/check.js",
     "test": "npm run check"
   },
   "keywords": [
@@ -19,6 +31,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "cheerio": "^1.2.0",
+    "pdf-parse": "^2.4.5",
     "playwright": "^1.58.2"
   }
 }

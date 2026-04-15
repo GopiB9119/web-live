@@ -1,0 +1,587 @@
+{
+  "totalUrls": 50,
+  "succeeded": 20,
+  "failed": 30,
+  "results": [
+    {
+      "url": "https://www.asana.com/jobs/apply/7367282?gh_jid=7367282",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/6937795?gh_jid=6937795",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.asana.com/jobs/apply/5480143?gh_jid=5480143",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/benchling/91cd19af-45f9-4fbd-9fd6-31b576070a60",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/benchling/91cd19af-45f9-4fbd-9fd6-31b576070a60",
+      "jobPostingId": 92,
+      "title": "Software Engineer, Developer Enablement",
+      "companyName": "Benchling",
+      "locationText": "TELECOMMUTE | San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-92\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-92\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-92\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-92\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/benchling/a60e6f18-5056-4b89-9450-e746bc8f404c",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/benchling/a60e6f18-5056-4b89-9450-e746bc8f404c",
+      "jobPostingId": 93,
+      "title": "Software Engineer, Developer Enablement",
+      "companyName": "Benchling",
+      "locationText": "TELECOMMUTE | San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-93\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-93\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-93\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-93\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/benchling/9369fee4-7a84-429d-816c-caf72b578c1a",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/benchling/9369fee4-7a84-429d-816c-caf72b578c1a",
+      "jobPostingId": 94,
+      "title": "Software Engineer, Developer Enablement",
+      "companyName": "Benchling",
+      "locationText": "TELECOMMUTE | San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-94\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-94\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-94\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-94\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/bitgo/jobs/8298001002",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/bitgo/jobs/8298001002",
+      "jobPostingId": 95,
+      "title": "Software Engineer - Trade",
+      "companyName": "BitGo",
+      "locationText": "Toronto, Ontario, Canada",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-95\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-95\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-95\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-95\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/7705523",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/checkr/jobs/7705523",
+      "jobPostingId": 96,
+      "title": "Software Engineer, Reliability",
+      "companyName": "Checkr",
+      "locationText": "Denver, Colorado, United States; San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-96\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-96\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-96\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-96\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/2bbe9f02-83a5-4173-98be-9085d1cb5693",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/6e6f5bc2-eb32-40e2-bba9-cfa56479600d",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/47994d20-cc6a-436b-8da0-2eceabfd413e",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/88d47f97-0bea-448c-9abb-4720e4acf17a",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/e08262e8-c089-488d-9b59-9e21f7702b64",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/77bf35db-119c-4533-8187-1e8d5ae08c45",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/8d07fe0f-34aa-458b-88e8-091469a963dc",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/010063bd-6083-4fc0-a455-e6f0193b5347",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/54a9cfcd-570a-4e9c-b52c-bd2336c60991",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/36e69353-0452-4bf6-9f35-b1e7307959a7",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/0ec39ed7-a5dc-4551-bb26-b7f4f9fb4a74",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/6d576a09-f30d-4e5e-bb58-5d7ef56cb511",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/45c815b0-5100-4934-8558-0e750b8aed79",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/3551cdaa-cf08-4c04-adbe-a968185bc769",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/94cc6684-9dbf-43f9-8ffc-405614e64ddd",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cursor/515926c1-f044-4aff-9d5f-0bb84cb7eca2",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Ashby page."
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/devrev/jobs/4018541004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/devrev/jobs/4018541004",
+      "jobPostingId": 97,
+      "title": "Software Developer: Systems",
+      "companyName": "DevRev",
+      "locationText": "Ljubljana, Ljubljana, Slovenia",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-97\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-97\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-97\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-97\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/devrev/jobs/5808263004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/devrev/jobs/5808263004",
+      "jobPostingId": 98,
+      "title": "Software Engineer - Incidents",
+      "companyName": "DevRev",
+      "locationText": "Buenos Aires, Argentina",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-98\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-98\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-98\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-98\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8487457002",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/discord/jobs/8487457002",
+      "jobPostingId": 99,
+      "title": "Software Engineer- Database Infrastructure",
+      "companyName": "Discord",
+      "locationText": "San Francisco Bay Area",
+      "status": "blocked",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-99\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-99\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-99\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-99\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8475544002",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/discord/jobs/8475544002",
+      "jobPostingId": 100,
+      "title": "Software Engineer, Safety Experience",
+      "companyName": "Discord",
+      "locationText": "San Francisco Bay Area",
+      "status": "blocked",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-100\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-100\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-100\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-100\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+      "jobPostingId": 101,
+      "title": "Software Engineer, C++",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-101\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-101\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-101\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-101\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+      "jobPostingId": 102,
+      "title": "Software Engineer, Data Infrastructure",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-102\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-102\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-102\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-102\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+      "jobPostingId": 103,
+      "title": "Software Engineer, Developer Experience",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-103\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-103\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-103\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-103\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+      "jobPostingId": 104,
+      "title": "Software Engineer, Distributed Systems",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-104\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-104\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-104\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-104\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5692524004?gh_jid=5692524004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5692524004?gh_jid=5692524004",
+      "jobPostingId": 105,
+      "title": "Software Engineer, Fullstack - Figma Weave (Tel Aviv, Israel)",
+      "companyName": "Figma",
+      "locationText": "Tel Aviv, Israel",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-105\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-105\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-105\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-105\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5552522004?gh_jid=5552522004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5552522004?gh_jid=5552522004",
+      "jobPostingId": 106,
+      "title": "Software Engineer, Graphics & Media",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-106\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-106\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-106\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-106\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5552560004?gh_jid=5552560004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5552560004?gh_jid=5552560004",
+      "jobPostingId": 107,
+      "title": "Software Engineer, Growth & Monetization",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-107\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-107\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-107\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-107\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5551649004?gh_jid=5551649004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5551649004?gh_jid=5551649004",
+      "jobPostingId": 108,
+      "title": "Software Engineer, Production Engineering",
+      "companyName": "Figma",
+      "locationText": "San Francisco, CA • New York, NY • United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-108\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-108\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-108\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-108\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://boards.greenhouse.io/figma/jobs/5781928004?gh_jid=5781928004",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "greenhouse",
+      "finalUrl": "https://job-boards.greenhouse.io/figma/jobs/5781928004?gh_jid=5781928004",
+      "jobPostingId": 109,
+      "title": "Software Engineer, Production Engineering (London, United Kingdom)",
+      "companyName": "Figma",
+      "locationText": "London, England",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-109\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-109\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-109\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-109\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7563810003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7561385003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://www.klaviyo.com/careers/jobs?gh_jid=7668047003",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8459158002?gh_jid=8459158002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8477518002?gh_jid=8477518002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8326337002?gh_jid=8326337002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8396751002?gh_jid=8396751002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8452280002?gh_jid=8452280002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8492315002?gh_jid=8492315002",
+      "ok": false,
+      "attempts": 2,
+      "error": "Could not extract required job fields from Greenhouse page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mercor/4f4fc8c3-4056-47bb-9e00-1db6e5dd958f",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/mercor/4f4fc8c3-4056-47bb-9e00-1db6e5dd958f",
+      "jobPostingId": 110,
+      "title": "Software Engineer, Agentic Product",
+      "companyName": "Mercor",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-110\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-110\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-110\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-110\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mercor/dd4f59a1-d077-4c20-8333-9a7706210e99",
+      "ok": true,
+      "attempts": 1,
+      "adapter": "ashby",
+      "finalUrl": "https://jobs.ashbyhq.com/mercor/dd4f59a1-d077-4c20-8333-9a7706210e99",
+      "jobPostingId": 111,
+      "title": "Software Engineer, Automation",
+      "companyName": "Mercor",
+      "locationText": "San Francisco, California, United States",
+      "status": "review_required",
+      "duplicate": false,
+      "refreshed": false,
+      "aliases": {
+        "latestFetchJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-111\\latest-fetch.json",
+        "latestFetchSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-111\\latest-fetch-summary.txt",
+        "latestStatusJsonPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-111\\latest-status.json",
+        "latestStatusSummaryPath": "C:\\Users\\91961\\web\\resume\\web-live\\data\\artifacts\\job-111\\latest-status-summary.txt"
+      }
+    },
+    {
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7719763",
+      "ok": false,
+      "attempts": 2,
+      "error": "Job URL resolved to an unsupported final host: https://www.mongodb.com/careers/jobs/7719763"
+    },
+    {
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7779598",
+      "ok": false,
+      "attempts": 2,
+      "error": "Job URL resolved to an unsupported final host: https://www.mongodb.com/careers/jobs/7779598"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+const WORKFLOW_STATES = Object.freeze({
+  DISCOVERED: 'discovered',
+  NORMALIZED: 'normalized',
+  TRUST_CHECKED: 'trust_checked',
+  BLOCKED: 'blocked',
+  REVIEW_REQUIRED: 'review_required',
+  SCORED: 'scored',
+  SHORTLISTED: 'shortlisted',
+  REJECTED: 'rejected',
+  DRAFT_PREPARED: 'draft_prepared',
+  APPROVED_FOR_FILL: 'approved_for_fill',
+  BROWSER_FILLING: 'browser_filling',
+  READY_TO_SUBMIT: 'ready_to_submit',
+  SUBMITTED: 'submitted',
+  PAUSED: 'paused'
+});
+
+const ALLOWED_TRANSITIONS = Object.freeze({
+  [WORKFLOW_STATES.DISCOVERED]: [WORKFLOW_STATES.NORMALIZED],
+  [WORKFLOW_STATES.NORMALIZED]: [WORKFLOW_STATES.TRUST_CHECKED],
+  [WORKFLOW_STATES.TRUST_CHECKED]: [
+    WORKFLOW_STATES.BLOCKED,
+    WORKFLOW_STATES.REVIEW_REQUIRED,
+    WORKFLOW_STATES.SCORED
+  ],
+  [WORKFLOW_STATES.REVIEW_REQUIRED]: [
+    WORKFLOW_STATES.SCORED,
+    WORKFLOW_STATES.BLOCKED,
+    WORKFLOW_STATES.SHORTLISTED,
+    WORKFLOW_STATES.REJECTED,
+    WORKFLOW_STATES.PAUSED
+  ],
+  [WORKFLOW_STATES.SCORED]: [
+    WORKFLOW_STATES.SHORTLISTED,
+    WORKFLOW_STATES.BLOCKED,
+    WORKFLOW_STATES.REJECTED,
+    WORKFLOW_STATES.PAUSED
+  ],
+  [WORKFLOW_STATES.SHORTLISTED]: [WORKFLOW_STATES.DRAFT_PREPARED, WORKFLOW_STATES.PAUSED],
+  [WORKFLOW_STATES.REJECTED]: [],
+  [WORKFLOW_STATES.DRAFT_PREPARED]: [
+    WORKFLOW_STATES.APPROVED_FOR_FILL,
+    WORKFLOW_STATES.PAUSED
+  ],
+  [WORKFLOW_STATES.APPROVED_FOR_FILL]: [
+    WORKFLOW_STATES.BROWSER_FILLING,
+    WORKFLOW_STATES.PAUSED
+  ],
+  [WORKFLOW_STATES.BROWSER_FILLING]: [
+    WORKFLOW_STATES.READY_TO_SUBMIT,
+    WORKFLOW_STATES.PAUSED
+  ],
+  [WORKFLOW_STATES.READY_TO_SUBMIT]: [WORKFLOW_STATES.SUBMITTED, WORKFLOW_STATES.PAUSED],
+  [WORKFLOW_STATES.PAUSED]: [
+    WORKFLOW_STATES.APPROVED_FOR_FILL,
+    WORKFLOW_STATES.BROWSER_FILLING,
+    WORKFLOW_STATES.READY_TO_SUBMIT
+  ],
+  [WORKFLOW_STATES.SUBMITTED]: [],
+  [WORKFLOW_STATES.BLOCKED]: []
+});
+
+function isKnownState(state) {
+  return Object.values(WORKFLOW_STATES).includes(state);
+}
+
+function canTransition(fromState, toState) {
+  if (!isKnownState(fromState) || !isKnownState(toState)) {
+    return false;
+  }
+
+  return ALLOWED_TRANSITIONS[fromState].includes(toState);
+}
+
+function assertValidTransition(fromState, toState) {
+  if (!canTransition(fromState, toState)) {
+    throw new Error(`Invalid workflow transition: ${fromState} -> ${toState}`);
+  }
+}
+
+module.exports = {
+  WORKFLOW_STATES,
+  ALLOWED_TRANSITIONS,
+  isKnownState,
+  canTransition,
+  assertValidTransition
+};
