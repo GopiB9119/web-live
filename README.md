@@ -107,3 +107,148 @@ npm run mcp:edge
 ```powershell
 npm run check
 ```
+
+Resume extraction:
+
+```powershell
+npm run profile:extract
+```
+
+Database initialization:
+
+```powershell
+npm run db:init
+```
+
+Store extracted profile in SQLite:
+
+```powershell
+npm run profile:store
+```
+
+Run extraction and store together:
+
+```powershell
+npm run profile:sync
+```
+
+Evaluate a job source and trust decision:
+
+```powershell
+npm run trust:evaluate -- --source-url https://jobs.example.com/role --company-name Example --title "Software Engineer" --description "Trusted job description text here"
+```
+
+Ingest a job into the local database, run trust checks, and score it against the latest stored profile:
+
+```powershell
+npm run job:intake -- --source-url https://jobs.example.com/role --company-name Example --title "Software Engineer" --description "Trusted job description text here"
+```
+
+Fetch a supported live job page and run the same intake pipeline automatically:
+
+```powershell
+npm run job:fetch -- --url https://jobs.lever.co/company/role
+npm run job:fetch -- --url https://jobs.ashbyhq.com/company/job-id
+npm run job:fetch -- --url https://job-boards.greenhouse.io/company/jobs/1234567
+npm run job:fetch -- --url https://jobs.lever.co/company/role --refresh-existing true
+```
+
+Batch intake is also supported for multiple approved ATS URLs in one run:
+
+```powershell
+npm run job:fetch -- --url https://jobs.lever.co/company/role --url https://job-boards.greenhouse.io/company/jobs/1234567
+npm run job:fetch -- --urls-file data/jobs/urls.txt
+npm run job:fetch -- --urls-file data/jobs/urls.json --continue-on-error true
+```
+
+`urls.txt` can contain one URL per line and optional `#` comments. `urls.json` can contain a JSON array of URL strings or objects with `url`, `sourceUrl`, or `source_url`.
+
+The `job:fetch` command also writes a stable alias in the job artifact folder:
+- `latest-fetch.json`
+- `latest-fetch-summary.txt`
+- `latest-status.json`
+- `latest-status-summary.txt`
+
+Review queue commands:
+
+```powershell
+npm run review:jobs -- list
+npm run review:jobs -- decide --job-id 1 --decision approve --notes "Looks relevant"
+```
+
+Build an application plan for an approved job:
+
+```powershell
+npm run plan:application -- --job-id 2 --fields full_name,email,phone,location,resume_file_path,professional_summary,linkedin_url
+```
+
+Store truthful non-resume application facts that official ATS forms ask often in `data/profile/application-preferences.json`. This repo now reads LinkedIn, notice period, latest company/title, country-specific work authorization, sponsorship answers, and country-specific salary expectations from that file. Account passwords are intentionally not stored there; if an official site requires account creation, set `JOB_AGENT_ACCOUNT_PASSWORD` in your shell before running the official ATS helper.
+
+Prepare an official ATS job by discovering the live form first, planning only for fields that are actually present, and then optionally running ready or submit:
+
+```powershell
+npm run plan:official -- --job-id 113 --headless true
+npm run plan:official -- --job-id 113 --headless false --submit true --confirm-submit true --pause-on-challenge true
+```
+
+If a discovered field uses `cover_letter`, the planner now generates a company-and-role-specific cover letter from the stored resume profile. Text cover letters are filled directly, and file-based cover letters are written as `.txt` attachments under `data/cover-letters/`.
+
+Resolve a manual planner field with user-provided input:
+
+```powershell
+npm run plan:answer -- --job-id 2 --field linkedin_url --value https://linkedin.com/in/example
+```
+
+Inspect and advance execution for a stored application plan:
+
+```powershell
+npm run execute:plan -- show --job-id 4
+npm run execute:plan -- ready --job-id 4 --headless true
+npm run execute:plan -- ready --job-id 4 --headless true --json-only true
+npm run execute:plan -- ready --job-id 4 --headless true --artifacts-only true
+npm run execute:plan -- submit --job-id 4 --headless false --confirm-submit true
+npm run execute:plan -- submit --job-id 4 --headless false --confirm-submit true --pause-on-challenge true
+npm run execute:plan -- discover --job-id 4 --headless true
+npm run execute:plan -- run --job-id 4 --headless false
+npm run execute:plan -- inspect --job-id 4 --headless true
+npm run execute:plan -- start --job-id 4
+npm run execute:plan -- complete --job-id 4 --action-id 12 --current-url https://jobs.example.com/apply --note "Verified field value"
+```
+
+The `ready` command also writes stable aliases in the job artifact folder:
+- `latest-ready.json`
+- `latest-ready.png`
+- `latest-status.json`
+- `latest-status-summary.txt`
+
+The `submit` command is irreversible. It replays safe steps to the review gate, clicks the live submit button, updates workflow state to `submitted`, and requires `--confirm-submit true`. If the site presents a CAPTCHA or similar human-verification gate after the submit click, rerun with `--pause-on-challenge true` so the command keeps the opened browser alive while you solve the challenge and, if needed, click Submit manually. The command now keeps polling for either a real confirmation or Lever's verification-error banner instead of failing immediately.
+
+Optional `ready` output filters:
+- `--json-only true`: return a concise live readiness summary.
+- `--artifacts-only true`: return only the readiness verdict plus alias/evidence paths.
+
+When field matching fails during execution, saved evidence now includes an `execution-match-diagnostics` JSON artifact with ranked candidate fields plus compact `whyNotMatched` reason summaries for debugging.
+
+## Planning docs
+
+- Current active brief: [docs/build-brief-live-lever-validation.md](docs/build-brief-live-lever-validation.md)
+- Current pre-build gate: [docs/milestone-gate-live-lever-validation.md](docs/milestone-gate-live-lever-validation.md)
+- Start here before major product or architecture changes: [docs/owner-operating-system.md](docs/owner-operating-system.md)
+- Use this before major implementation: [docs/build-brief-template.md](docs/build-brief-template.md)
+- Use this when checking scope drift: [docs/roadmap-ruthless-audit.md](docs/roadmap-ruthless-audit.md)
+- Use this before calling a milestone done: [docs/milestone-gate-checklist.md](docs/milestone-gate-checklist.md)
+- [docs/mvp-requirements.md](docs/mvp-requirements.md)
+- [docs/system-architecture.md](docs/system-architecture.md)
+- [docs/build-roadmap.md](docs/build-roadmap.md)
+- [docs/trust-policy.md](docs/trust-policy.md)
+- [docs/owner-operating-system.md](docs/owner-operating-system.md)
+- [docs/build-brief-template.md](docs/build-brief-template.md)
+- [docs/roadmap-ruthless-audit.md](docs/roadmap-ruthless-audit.md)
+- [docs/milestone-gate-checklist.md](docs/milestone-gate-checklist.md)
+- [docs/product-handbook.md](docs/product-handbook.md)
+- [docs/personal-agent-charter.md](docs/personal-agent-charter.md)
+- [docs/engineering-playbook.md](docs/engineering-playbook.md)
+- [docs/risks-and-anti-patterns.md](docs/risks-and-anti-patterns.md)
+- [docs/feature-backlog.md](docs/feature-backlog.md)
+#   r e s u m e - a g e n t  
+ 
